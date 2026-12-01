@@ -1,0 +1,20 @@
+//Exercicio 1.1
+let num = [1, 2, 3, 4, 5, 6]
+
+let numerosFiltrados = num.filter(numero => numero % 2 == 0)
+console.log(numerosFiltrados)
+
+//Exercicio 2.1
+let valores = [5, 12, 8, 20, 3, 15]
+valores.forEach(valor => {
+    if (valor > 10) {
+        console.log(valor)
+    }
+})
+
+let nome = ["Ana", "João", "Gabriel", "Lu"]
+nome.forEach(nome => {
+    if (nome.length < 5) {
+        console.log(nome)
+    }
+})
